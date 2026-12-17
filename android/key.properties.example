@@ -1,0 +1,6 @@
+# Copy this file to android/key.properties on your machine and fill in the values.
+# android/key.properties is git-ignored. Never commit the real file.
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEYSTORE_PASSWORD
+keyAlias=upload
+storeFile=../../keystore/finwise-upload-keystore.p12

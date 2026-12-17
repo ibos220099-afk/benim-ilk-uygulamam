@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/cron/daily-reminder", "schedule": "0 9 * * *" },
+    { "path": "/api/cron/budget-check", "schedule": "0 12 * * *" },
+    { "path": "/api/cron/monthly-summary", "schedule": "0 9 1 * *" }
+  ]
+}

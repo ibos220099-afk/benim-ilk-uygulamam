@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Finwise</string>
+    <string name="title_activity_main">Finwise</string>
+    <string name="package_name">com.finwise.app</string>
+    <string name="custom_url_scheme">com.finwise.app</string>
+</resources>
