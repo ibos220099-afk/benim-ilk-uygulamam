@@ -561,6 +561,10 @@ export function ProfilePanel({ profile, onSave, tokens, onGetTokens }: ProfilePa
           +
         </button>
       </div>
+
+      <a href="/privacy" target="_blank" rel="noopener noreferrer" className="block py-2 text-center text-xs text-[#636E88] underline">
+        {draft.language === 'Türkçe' ? 'Gizlilik Politikası' : 'Privacy Policy'}
+      </a>
     </form>
   )
 }

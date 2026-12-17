@@ -7,6 +7,7 @@
 4. Settings → Environment Variables (Production):
    - `GOOGLE_GENERATIVE_AI_API_KEY` (AI)
    - `CRON_SECRET` (rastgele 32+ karakter)
+   - `CONTACT_EMAIL` (gizlilik sayfasında görünecek iletişim e-postan)
    - Android bildirimi: `FIREBASE_SERVICE_ACCOUNT`
    - iOS bildirimi: `APNS_KEY_ID`, `APNS_TEAM_ID`, `APNS_KEY`, `APNS_BUNDLE_ID=com.finwise.app`
    - İstersen web bildirimi: `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`

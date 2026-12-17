@@ -31,7 +31,7 @@ Track spending, manage budgets and get tips from an AI money coach.
 - **İçerik derecelendirmesi:** Finans/yardımcı uygulama, şiddet/uygunsuz içerik yok.
 - **Hedef kitle:** 18+ (çocuklara yönelik değil).
 - **Hesap silme:** Hesap/giriş yok, anonim kullanıcı kimliği var → "Hesap oluşturma yok" seçilir.
-- **Gizlilik politikası:** Zorunlu. Gemini'ye veri gönderildiğini, bildirim token'ı tutulduğunu ve silme isteği için iletişim e-postasını yaz.
+- **Gizlilik politikası:** Zorunlu. Hazır sayfa: `https://SITE-ADIN/privacy` (Vercel'e `CONTACT_EMAIL` değişkeni olarak e-postanı ekle). Gemini'ye veri gönderildiğini, bildirim token'ı tutulduğunu ve silme isteği için iletişim e-postasını yaz.
 
 ## Görsel gereksinimleri
 - Uygulama ikonu 512×512 PNG
